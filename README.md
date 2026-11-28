@@ -4,14 +4,14 @@ MSc student in Applied Computing at the British Columbia Institute of Technology
 
 My research interests are scientific and probabilistic machine learning, differentiable simulation, inverse problems, parameter identifiability, and uncertainty quantification. I am interested in PhD research opportunities in these areas.
 
-## Public research code
+## Public code and reproducibility resources
 
 | Repository | Focus | Start here |
 | --- | --- | --- |
 | [mc-inverse-identifiability](https://github.com/bing-er/mc-inverse-identifiability) | Local identifiability in layered diffuse-reflectance inversion using differentiable Monte Carlo. | Frozen reproducibility package; CPU evidence verification and optional GPU transport regeneration. |
 | [tunnelshift](https://github.com/bing-er/tunnelshift) | Cross-dataset and cross-environment evaluation of DNS-over-HTTPS tunnel detectors. | Experimental evaluation code with controls for base rates, feature extraction, and uncertainty. |
 
-Repository descriptions refer to the public code and artifacts. Publication status and citation details should be checked in each repository.
+These links point to existing public code and artifacts. Code availability or a software DOI does not imply that an associated manuscript has been accepted or published.
 
 ## Selected applied ML and computing projects
 
@@ -33,3 +33,4 @@ Python · JAX · NumPy · pandas · scikit-learn · PyTorch · TensorFlow/Keras 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/binger-yu/) · [Email](mailto:cvbinger@gmail.com)
+
